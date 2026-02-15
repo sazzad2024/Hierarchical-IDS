@@ -29,8 +29,11 @@ crAPI-main/
 # Ignore all model files in root of models/, then whitelist the structured folders
 models/*.*
 !models/baseline/
+!models/baseline/*.joblib
 !models/hybrid/
+!models/hybrid/*.joblib
 !models/sieve/
+!models/sieve/*.joblib
 
 # Documentation Persistence
 !README.md
