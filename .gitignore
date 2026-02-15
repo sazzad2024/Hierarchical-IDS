@@ -1,0 +1,37 @@
+# System Configuration
+.DS_Store
+Thumbs.db
+
+# Project Folder Exclusions
+crAPI-main/
+
+# Source Code Exclusion
+*.py
+
+# Documentation Exclusion
+*.pdf
+
+# Dataset & Binary Object Exclusion
+*.csv
+*.joblib
+*.pkl
+
+# Jupyter Metadata
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Notebook Hygiene
+# Ignore all notebooks by default, then whitelist the professional one
+*.ipynb
+!CougarShield_Professional_AI_Results.ipynb
+
+# Model File Hygiene
+# Ignore all model files in root of models/, then whitelist the structured folders
+models/*.*
+!models/baseline/
+!models/hybrid/
+!models/sieve/
+
+# Documentation Persistence
+!README.md
+!.gitignore
